@@ -1,3 +1,15 @@
+## Install
+
+`sudo snap install foobar2000`
+
+## After Install Run These
+
+`sudo snap connect foobar2000:hardware-observe core:hardware-observe`
+
+`sudo snap connect foobar2000:process-control core:process-control`
+
+`sudo snap connect foobar2000:cups-control core:cups-control`
+
 ## Fixes
 
 Plasma has issues for wine apps pinned on taskmanager.
@@ -18,7 +30,7 @@ Plasma has issues for wine apps pinned on taskmanager.
 
 foobar2000 known issues on Wine.
 
-* Audio breaking occur sometimes.
+* Audio breaking occur sometimes (known issue under wine).
 * Ui glitch breaks foobar2000 not work (This snap has workaround for it).
 * Above ui fix cause that you can't resize app window as it resets back on every run though you can resize inside controls like playlist columns, above controls then lock it at your liking.
 
