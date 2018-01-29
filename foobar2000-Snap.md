@@ -12,7 +12,7 @@
 
 ## Fixes
 
-Plasma has issues for wine apps pinned on taskmanager.
+KDE Plasma has issues for wine apps pinned on taskmanager.
 
 1. Edit file with your fav editor with root access.
  `/etx/xdg/taskmanagerrulesrc`
