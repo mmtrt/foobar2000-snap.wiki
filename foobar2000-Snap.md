@@ -32,6 +32,7 @@ foobar2000 known issues on Wine.
 
 * Audio breaking occur sometimes (known issue under wine).
 * Volume control does not work on app (known issue).
+* Album art does not work (needs GDI plus on wineprefix).
 * Ui glitch breaks foobar2000 not work (This snap has workaround for it).
 * Above ui fix cause that you can't resize app window as it resets back on every run though you can resize inside controls like playlist columns, above controls then lock it at your liking.
 
