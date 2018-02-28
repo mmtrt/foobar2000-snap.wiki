@@ -1,14 +1,19 @@
 ## Install
+**stable**
 
 `sudo snap install foobar2000`
 
-## After Install Run These
+**beta**
 
-`sudo snap connect foobar2000:hardware-observe core:hardware-observe`
+`sudo snap install foobar2000 --beta`
 
-`sudo snap connect foobar2000:process-control core:process-control`
+***After installing this snap it is mandatory to run these commands without connecting these snap will not work***
 
-`sudo snap connect foobar2000:cups-control core:cups-control`
+`sudo snap connect foobar2000:hardware-observe`
+
+`sudo snap connect foobar2000:process-control`
+
+`sudo snap connect foobar2000:cups-control`
 
 ## Fixes
 
