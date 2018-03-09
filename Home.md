@@ -1,6 +1,9 @@
 ## foobar2000 Snap
 
 ## Install
+
+_Note: After installing this snap it is mandatory to connect plugs without connecting these snap will not work_
+
 **stable**
 
 `sudo snap install foobar2000`
@@ -9,11 +12,15 @@
 
 `sudo snap install foobar2000 --beta`
 
-***After installing this snap it is mandatory to run these commands without connecting these snap will not work***
+**Mandatory Plug**
+
+`sudo snap connect foobar2000:process-control`
+
+**Optional Plugs**
 
 `sudo snap connect foobar2000:hardware-observe`
 
-`sudo snap connect foobar2000:process-control`
+`sudo snap connect foobar2000:removable-media`
 
 `sudo snap connect foobar2000:cups-control`
 
