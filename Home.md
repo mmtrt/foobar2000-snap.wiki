@@ -61,7 +61,7 @@ _Note: After installing this snap it is mandatory to connect plugs without conne
 
 foobar2000 known issues on Wine.
 
-* Audio breaking occur sometimes (known issue under wine).
+* Audio breaking occur sometimes (known issue under wine). ( make sure to switch the playback output device to pulseaudio in foobar2000's preferences )
 * ~~Volume control does not work on app (known issue).~~ **_fixed on snap #46 update_**
 * ~~Album art does not work (needs GDI plus on wineprefix).~~ **_fixed on snap #46 update_**
 * ~~Columns UI component needs at least xp sp3 to work.~~ **_fixed on snap #47 update_**
