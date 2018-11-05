@@ -6,23 +6,15 @@ _Note: After installing this snap it is mandatory to connect plugs without conne
 
 **stable**
 
-`sudo snap install foobar2000`
+`snap install foobar2000`
 
 **beta**
 
-`sudo snap install foobar2000 --beta`
-
-**Mandatory Plug**
-
-`sudo snap connect foobar2000:process-control`
+`snap install foobar2000 --beta`
 
 **Optional Plugs**
 
-`sudo snap connect foobar2000:hardware-observe`
-
-`sudo snap connect foobar2000:removable-media`
-
-`sudo snap connect foobar2000:cups-control`
+`snap connect foobar2000:removable-media`
 
 ## Fixes
 
@@ -65,7 +57,7 @@ foobar2000 known issues on Wine.
 * ~~Volume control does not work on app (known issue).~~ **_fixed on snap #46 update_**
 * ~~Album art does not work (needs GDI plus on wineprefix).~~ **_fixed on snap #46 update_**
 * ~~Columns UI component needs at least xp sp3 to work.~~ **_fixed on snap #47 update_**
-* ~~Ui glitch breaks foobar2000 not work (This snap has workaround for it).~~ _**workaround removed** [82e832c](https://github.com/mmtrt/foobar2000/commit/29194d9419c8736a537202602e13ffa193485c90)_
-* ~~Above ui fix cause that you can't resize app window as it resets back on every run though you can resize inside controls like playlist columns, above controls then lock it at your liking.~~
+* Ui glitch breaks foobar2000 not work (This snap has workaround for it).
+* Above ui fix cause that you can't resize app window as it resets back on every run though you can resize inside controls like playlist columns, above controls then lock it at your liking.
 
 
