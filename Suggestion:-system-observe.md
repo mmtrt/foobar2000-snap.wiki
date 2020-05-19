@@ -1,0 +1,2 @@
+I wanted to add this suggestion, but couldn't find where to put it.
+A way to to let foobar2000 to communicate with Discord Rich Presence (https://github.com/snapcrafters/discord/issues/25) using the foo_discord_rich (https://github.com/TheQwertiest/foo_discord_rich).
