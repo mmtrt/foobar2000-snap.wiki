@@ -16,21 +16,9 @@ _Note: After installing this snap it is mandatory to connect plugs without conne
 
 `snap connect foobar2000:removable-media`
 
+`snap connect foobar2000:system-observe`
+
 ## Fixes
-
-**KDE Plasma has issues for wine apps pinned on taskmanager.**
-
-1. Edit file with your fav editor with root access.
- `/etc/xdg/taskmanagerrulesrc`
-
-1. Change
- `ManualOnly=Wine`
-
-1. To
- `#ManualOnly=Wine`
-
-1. Save
- logout then login
 
 **KDE Plasma default font rendering on wine not so good.**
 
