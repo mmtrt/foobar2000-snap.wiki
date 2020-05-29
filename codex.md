@@ -1,0 +1,1 @@
+installing in snap makes it impossible to install the much needed codec pack. Without it Foobar is not complete. Any chance adding this?
