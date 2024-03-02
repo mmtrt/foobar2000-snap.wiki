@@ -2,50 +2,48 @@
 
 ## Install
 
-_Note: After installing this snap it is mandatory to connect plugs without connecting these snap will not work_
+_Note: After installing this snap it is necessary to connect mentioned plug without connecting snap will not have permission to access external mounted storage devices_
 
 **stable**
 
-`snap install foobar2000`
-
-**beta**
-
-`snap install foobar2000 --beta`
+```
+snap install foobar2000
+```
 
 **Optional Plugs**
 
-`snap connect foobar2000:removable-media`
-
-`snap connect foobar2000:system-observe`
+```
+snap connect foobar2000:removable-media
+```
 
 ## Fixes
-
-**KDE Plasma default font rendering on wine not so good.**
-
-1. Open plasma settings
-
-1. Open fonts 
-
-1. Change use anti-aliasing to `enabled` from `default`
-
-1. Open configure
-
-1. Change Sub-pixel rendering type to `RGB` from `System default`
-
-1. Change Hinting style to `Slight` from `System default`
-
-1. Apply then run the snap app
-
+Audio
+- for fixing audio issues and improving install [foo_out_pulse](https://github.com/sammoth/foo_out_pulse/releases) component in `foobar2000`.
+- create `pipewire` user conf for `foo_out_pulse` component and for those distros that don't use `pipewire` see instructions for this under [foo_out_pulse](https://github.com/sammoth/foo_out_pulse) repo
+```
+$HOME/.config/pipewire/pipewire-pulse.conf.d/foobar2000.conf
+```
+```
+pulse.properties = {
+     server.address = [
+         "unix:native"                    # needed for normal operation
+         { address = "tcp:127.0.0.1:4713" # for foo_out_pulse
+           client.access = "unrestricted" # permissions for clients
+         }
+     ]
+}
+```
+- restart pipewire services for applying changes.
+```
+systemctl --user restart pipewire-pulse.service
+```
+- open `foobar2000` options and select `playback` --> `output` --> `pulseaudio: localhost` click apply and check audio playback quality.
 
 ## Issues
 
-foobar2000 known issues on Wine.
+`foobar2000` known issues under `Wine`.
 
-* Audio breaking occur sometimes (known issue under wine). ( make sure to switch the playback output device to pulseaudio in foobar2000's preferences )
-* ~~Volume control does not work on app (known issue).~~ **_fixed on snap #46 update_**
-* ~~Album art does not work (needs GDI plus on wineprefix).~~ **_fixed on snap #46 update_**
-* ~~Columns UI component needs at least xp sp3 to work.~~ **_fixed on snap #47 update_**
-* Ui glitch breaks foobar2000 not work (This snap has workaround for it).
-* Above ui fix cause that you can't resize app window as it resets back on every run though you can resize inside controls like playlist columns, above controls then lock it at your liking.
+* Audio cracking issue happen sometimes (check fixes section)
+
 
 
