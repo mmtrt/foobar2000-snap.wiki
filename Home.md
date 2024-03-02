@@ -17,7 +17,7 @@ snap connect foobar2000:removable-media
 ```
 
 ## Fixes
-Audio
+**Audio**
 - for fixing audio issues and improving install [foo_out_pulse](https://github.com/sammoth/foo_out_pulse/releases) component in `foobar2000`.
 - create `pipewire` user conf for `foo_out_pulse` component and for those distros that don't use `pipewire` see instructions for this under [foo_out_pulse](https://github.com/sammoth/foo_out_pulse) repo
 ```
@@ -38,6 +38,12 @@ pulse.properties = {
 systemctl --user restart pipewire-pulse.service
 ```
 - open `foobar2000` options and select `playback` --> `output` --> `pulseaudio: localhost` click apply and check audio playback quality.
+
+**Font**
+- increase font size? run this command in terminal and under graphics tab adjust dpi according to your needs
+```
+foobar2000.wine winecfg
+```
 
 ## Issues
 
